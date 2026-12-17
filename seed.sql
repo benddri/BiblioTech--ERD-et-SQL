@@ -93,8 +93,28 @@ VALUES
 -- Test des contraintes d'unicité (UNIQUE)
 -- INSERT INTO Adherents(nom, prenom, email, Date_inscription)
 -- VALUES ('Test', 'Email', 'salma.bennani@example.com', '2026-12-17');
+
 -- INSERT INTO ouvrage(titre,auteur,annee_publication,isbn,nombre_exemplaire)
 -- VALUES
 -- ('Livre Test', 'Auteur Test', 2026, '9780156012195', 5);
- 
+
+-- teste des supprission d'un adhérent ayant des prêts
+-- DELETE FROM adherents
+-- WHERE id_adherents =1
+
+-- teste de statu par defaut
+--  INSERT INTO Adherents(nom,prenom,email,telephone,Date_inscription)
+--  VALUES
+-- ('test', 'Statut', 'test.status@example.com', '061234567822', '2026-01-10');
+
+--  Tester les contraintes CHECK
+
+--  INSERT INTO ouvrage(titre,auteur,annee_publication,isbn,nombre_exemplaire)
+--  VALUES
+-- ('Le Petit Prince', 'Antoine de Saint-Exupery', -2000, '9780156012195', 5);
+
+
+--  INSERT INTO ouvrage(titre,auteur,annee_publication,isbn,nombre_exemplaire)
+--  VALUES
+-- ('Le Petit Prince', 'Antoine de Saint-Exupery', 1943, '9780156012195', 0);
  

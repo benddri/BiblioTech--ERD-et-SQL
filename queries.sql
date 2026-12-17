@@ -63,7 +63,11 @@ INNER JOIN ouvrage_categorie
 INNER JOIN ouvrage
   ON ouvrage.id_ouvrage= ouvrage_categorie.id_ouvrage
 GROUP BY categorie.id_categorie, categorie.libelle
-HAVING COUNT(*)> 1
+HAVING COUNT(*)> 1;
+-- test de status
+-- SELECT nom, statut
+-- FROM Adherents
+-- WHERE email = 'test.status@example.com';
 
 
 
