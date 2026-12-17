@@ -90,4 +90,11 @@ VALUES
 ('18','8'),
 ('19','8'),
 ('20','8');
+-- Test des contraintes d'unicité (UNIQUE)
+-- INSERT INTO Adherents(nom, prenom, email, Date_inscription)
+-- VALUES ('Test', 'Email', 'salma.bennani@example.com', '2026-12-17');
+-- INSERT INTO ouvrage(titre,auteur,annee_publication,isbn,nombre_exemplaire)
+-- VALUES
+-- ('Livre Test', 'Auteur Test', 2026, '9780156012195', 5);
+ 
  
